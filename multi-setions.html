@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Business Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #f4f4f4;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER / NAVIGATION -->
+<header>
+    <nav>
+        <h2>My Business</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <h1>Welcome to My Business</h1>
+    <p>
+        We provide professional, reliable, and affordable services
+        to help your business grow.
+    </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        We are a dedicated team with years of experience delivering
+        high-quality solutions for businesses of all sizes.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Service One</h3>
+            <p>High-quality service tailored to your needs.</p>
+        </div>
+        <div class="card">
+            <h3>Service Two</h3>
+            <p>Reliable solutions that deliver real results.</p>
+        </div>
+        <div class="card">
+            <h3>Service Three</h3>
+            <p>Affordable and professional support.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@mybusiness.com</p>
+    <p>Phone: +1 234 567 890</p>
+    <p>Location: Your City, Country</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 My Business. All rights reserved.
+</footer>
+
+</body>
+</html>
